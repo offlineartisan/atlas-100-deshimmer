@@ -1,10 +1,16 @@
 # atlas-100-deshimmer
 
-Real-time FFT restoration to strip AI/Suno metallic shimmer
+**Glass remover** · Reduce narrow spectral shimmer with inpainting.
+
+![Atlas 100 Glass remover CLAP editor with Start, Depth, Width and Smooth controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [TheApeMachine/deshimmer](https://github.com/TheApeMachine/deshimmer) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Real-time FFT restoration to strip AI/Suno metallic shimmer
 
 ## Download (Linux & macOS CLAP)
 
